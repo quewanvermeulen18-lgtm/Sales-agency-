@@ -1,0 +1,60 @@
+:root {
+  --bg: #f6f7f9; --card: #fff; --text: #1d2330; --muted: #6b7280; --line: #e3e6ea;
+  --accent: #2557d6; --ours: #0f7b4f; --theirs: #8a5a00; --danger: #b42318;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--text); background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.4rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 1.6rem 0 .6rem; }
+h3 { font-size: .9rem; margin: 0 0 .5rem; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .45rem .9rem; cursor: pointer; font: inherit; }
+button:disabled { opacity: .6; }
+button.link { background: none; color: var(--accent); padding: 0 .3rem; }
+button.link.danger { color: var(--danger); }
+input, select, textarea { font: inherit; padding: .4rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: #fff; width: 100%; }
+label { display: flex; flex-direction: column; gap: .25rem; font-size: .85rem; color: var(--muted); }
+label.inline { flex-direction: row; align-items: center; width: auto; }
+label.inline input { width: auto; }
+code { background: #eef0f3; padding: 0 .25rem; border-radius: 4px; }
+.app main { padding: 1.2rem 1.5rem 3rem; max-width: 1500px; margin: 0 auto; }
+.topbar { display: flex; align-items: center; gap: 1rem; padding: .7rem 1.5rem; background: var(--card); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.topbar nav { display: flex; gap: .2rem; }
+.topbar nav a { padding: .35rem .7rem; border-radius: 6px; color: var(--text); }
+.topbar nav a.active { background: #e8eefc; color: var(--accent); }
+.spacer { flex: 1; }
+.muted { color: var(--muted); }
+.small { font-size: .8rem; }
+.error { color: var(--danger); }
+.pre { white-space: pre-wrap; }
+.center { max-width: 380px; margin: 12vh auto; display: flex; flex-direction: column; gap: .8rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; margin: .8rem 0; }
+.card summary { cursor: pointer; font-weight: 600; }
+.toolbar { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.toolbar select, .toolbar input:not([type=checkbox]) { width: auto; min-width: 160px; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; align-items: end; }
+.form-grid .wide { grid-column: 1 / -1; }
+.form-grid > p { grid-column: 1 / -1; margin: 0; }
+.stats { display: flex; gap: .8rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1rem; min-width: 170px; }
+.stat .big { font-size: 1.15rem; font-weight: 600; margin-top: .2rem; }
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: .7rem; overflow-x: auto; padding-bottom: 1rem; }
+.column { background: #eceff3; border-radius: 10px; padding: .6rem; min-height: 200px; }
+.deal { background: var(--card); border-radius: 8px; padding: .6rem; margin-bottom: .5rem; border: 1px solid var(--line); display: flex; flex-direction: column; gap: .3rem; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: .4rem; }
+.badge, .pill { font-size: .72rem; padding: .1rem .45rem; border-radius: 999px; white-space: nowrap; }
+.pill { background: #e8eefc; color: var(--accent); }
+.badge.ours { background: #dcf3e8; color: var(--ours); }
+.badge.theirs { background: #fbefd5; color: var(--theirs); }
+.badge.ex-cleared { background: #dcf3e8; color: var(--ours); }
+.badge.ex-disputed { background: #fbefd5; color: var(--theirs); }
+.badge.ex-on_exclusion_list { background: #fde4e1; color: var(--danger); }
+table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: .88rem; }
+th, td { text-align: left; padding: .5rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: #fafbfc; font-weight: 600; color: var(--muted); font-size: .78rem; }
+td.num, th.num { text-align: right; }
+td.actions { white-space: nowrap; }
+tr.overdue td { background: #fff5f4; }
+td select { width: auto; }
